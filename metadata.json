@@ -1,0 +1,6 @@
+{
+  "name": "CivilizationOS Executive Operating Platform",
+  "description": "An executive operating system providing complete organizational command, 14-stage operating cycles, digital twin modeling, decision intelligence, governance, and multi-domain simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

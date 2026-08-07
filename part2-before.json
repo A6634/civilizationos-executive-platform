@@ -1,0 +1,199 @@
+{
+  "organization_3dd53d30-334a-458d-be35-86f7d6ee435f": {
+    "entity": {
+      "primitiveType": "Organization",
+      "lifecycleState": "active",
+      "name": "Titan Defense Systems Corp",
+      "code": "ORG-TITAN-DEFENSE",
+      "id": "organization_3dd53d30-334a-458d-be35-86f7d6ee435f",
+      "createdAt": "2026-07-24T10:25:56.942Z",
+      "updatedAt": "2026-07-24T10:25:56.942Z"
+    },
+    "events": [
+      {
+        "id": "evt_768e05dd-6601-4dba-810e-1b70c396db72",
+        "primitiveType": "Event",
+        "lifecycleState": "active",
+        "createdAt": "2026-07-24T10:25:56.942Z",
+        "updatedAt": "2026-07-24T10:25:56.942Z",
+        "eventType": "ENTITY_CREATED",
+        "targetEntityId": "organization_3dd53d30-334a-458d-be35-86f7d6ee435f",
+        "targetEntityType": "Organization",
+        "payload": {
+          "createdEntity": {
+            "primitiveType": "Organization",
+            "lifecycleState": "active",
+            "name": "Titan Defense Systems Corp",
+            "code": "ORG-TITAN-DEFENSE",
+            "id": "organization_3dd53d30-334a-458d-be35-86f7d6ee435f",
+            "createdAt": "2026-07-24T10:25:56.942Z",
+            "updatedAt": "2026-07-24T10:25:56.942Z"
+          }
+        },
+        "timestamp": "2026-07-24T10:25:56.942Z"
+      }
+    ]
+  },
+  "unit_0288a1c3-c7da-4dcf-b115-0c8a19e1abaa": {
+    "entity": {
+      "primitiveType": "Unit",
+      "lifecycleState": "active",
+      "name": "Advanced Systems Lab Unit",
+      "code": "UNIT-ADV-SYS",
+      "organizationId": "organization_3dd53d30-334a-458d-be35-86f7d6ee435f",
+      "id": "unit_0288a1c3-c7da-4dcf-b115-0c8a19e1abaa",
+      "createdAt": "2026-07-24T10:25:56.960Z",
+      "updatedAt": "2026-07-24T10:25:56.960Z"
+    },
+    "events": [
+      {
+        "id": "evt_db2acf4a-2172-49e9-b382-587d4ceca117",
+        "primitiveType": "Event",
+        "lifecycleState": "active",
+        "createdAt": "2026-07-24T10:25:56.960Z",
+        "updatedAt": "2026-07-24T10:25:56.960Z",
+        "eventType": "ENTITY_CREATED",
+        "targetEntityId": "unit_0288a1c3-c7da-4dcf-b115-0c8a19e1abaa",
+        "targetEntityType": "Unit",
+        "payload": {
+          "createdEntity": {
+            "primitiveType": "Unit",
+            "lifecycleState": "active",
+            "name": "Advanced Systems Lab Unit",
+            "code": "UNIT-ADV-SYS",
+            "organizationId": "organization_3dd53d30-334a-458d-be35-86f7d6ee435f",
+            "id": "unit_0288a1c3-c7da-4dcf-b115-0c8a19e1abaa",
+            "createdAt": "2026-07-24T10:25:56.960Z",
+            "updatedAt": "2026-07-24T10:25:56.960Z"
+          }
+        },
+        "timestamp": "2026-07-24T10:25:56.960Z"
+      }
+    ]
+  },
+  "person_fdf88e90-068c-4ee3-81a9-095e41da1707": {
+    "entity": {
+      "primitiveType": "Person",
+      "lifecycleState": "active",
+      "fullName": "Commander Sarah Connor",
+      "actorKind": "human",
+      "unitId": "unit_0288a1c3-c7da-4dcf-b115-0c8a19e1abaa",
+      "id": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+      "createdAt": "2026-07-24T10:25:56.977Z",
+      "updatedAt": "2026-07-24T10:25:56.977Z"
+    },
+    "events": [
+      {
+        "id": "evt_de75a4df-2b44-40a9-be53-1bc8e80796c1",
+        "primitiveType": "Event",
+        "lifecycleState": "active",
+        "createdAt": "2026-07-24T10:25:56.977Z",
+        "updatedAt": "2026-07-24T10:25:56.977Z",
+        "eventType": "ENTITY_CREATED",
+        "targetEntityId": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+        "targetEntityType": "Person",
+        "payload": {
+          "createdEntity": {
+            "primitiveType": "Person",
+            "lifecycleState": "active",
+            "fullName": "Commander Sarah Connor",
+            "actorKind": "human",
+            "unitId": "unit_0288a1c3-c7da-4dcf-b115-0c8a19e1abaa",
+            "id": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+            "createdAt": "2026-07-24T10:25:56.977Z",
+            "updatedAt": "2026-07-24T10:25:56.977Z"
+          }
+        },
+        "timestamp": "2026-07-24T10:25:56.977Z"
+      }
+    ]
+  },
+  "evidence_fbcbf12a-0e05-410c-a837-93962f32c092": {
+    "entity": {
+      "primitiveType": "Evidence",
+      "lifecycleState": "active",
+      "title": "Structural Thermal Imaging Audit Log #REC-88",
+      "evidenceType": "thermal_scan",
+      "source": "FLIR Thermal Array Sensor #102",
+      "payloadRef": "ref-thermal-titan-88",
+      "verifiedByPersonId": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+      "timestamp": "2026-07-24T10:25:56.979Z",
+      "id": "evidence_fbcbf12a-0e05-410c-a837-93962f32c092",
+      "createdAt": "2026-07-24T10:25:56.984Z",
+      "updatedAt": "2026-07-24T10:25:56.984Z"
+    },
+    "events": [
+      {
+        "id": "evt_fb783562-448d-4c52-aa51-d9fca7c91949",
+        "primitiveType": "Event",
+        "lifecycleState": "active",
+        "createdAt": "2026-07-24T10:25:56.984Z",
+        "updatedAt": "2026-07-24T10:25:56.984Z",
+        "eventType": "ENTITY_CREATED",
+        "targetEntityId": "evidence_fbcbf12a-0e05-410c-a837-93962f32c092",
+        "targetEntityType": "Evidence",
+        "payload": {
+          "createdEntity": {
+            "primitiveType": "Evidence",
+            "lifecycleState": "active",
+            "title": "Structural Thermal Imaging Audit Log #REC-88",
+            "evidenceType": "thermal_scan",
+            "source": "FLIR Thermal Array Sensor #102",
+            "payloadRef": "ref-thermal-titan-88",
+            "verifiedByPersonId": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+            "timestamp": "2026-07-24T10:25:56.979Z",
+            "id": "evidence_fbcbf12a-0e05-410c-a837-93962f32c092",
+            "createdAt": "2026-07-24T10:25:56.984Z",
+            "updatedAt": "2026-07-24T10:25:56.984Z"
+          }
+        },
+        "timestamp": "2026-07-24T10:25:56.984Z"
+      }
+    ]
+  },
+  "decision_13e5130b-c81e-49cf-8340-f450539e4cc5": {
+    "entity": {
+      "primitiveType": "Decision",
+      "lifecycleState": "active",
+      "title": "Containment Vault Pressurization Authorization",
+      "rationale": "FLIR Thermal Imaging verified zero temperature anomalies across all vault seals.",
+      "deciderPersonId": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+      "evidenceIds": [
+        "evidence_fbcbf12a-0e05-410c-a837-93962f32c092"
+      ],
+      "outcome": "VAULT_PRESSURIZATION_APPROVED",
+      "id": "decision_13e5130b-c81e-49cf-8340-f450539e4cc5",
+      "createdAt": "2026-07-24T10:25:56.991Z",
+      "updatedAt": "2026-07-24T10:25:56.991Z"
+    },
+    "events": [
+      {
+        "id": "evt_834ed6b7-c559-464b-b831-b1dbb48a4a6b",
+        "primitiveType": "Event",
+        "lifecycleState": "active",
+        "createdAt": "2026-07-24T10:25:56.991Z",
+        "updatedAt": "2026-07-24T10:25:56.991Z",
+        "eventType": "ENTITY_CREATED",
+        "targetEntityId": "decision_13e5130b-c81e-49cf-8340-f450539e4cc5",
+        "targetEntityType": "Decision",
+        "payload": {
+          "createdEntity": {
+            "primitiveType": "Decision",
+            "lifecycleState": "active",
+            "title": "Containment Vault Pressurization Authorization",
+            "rationale": "FLIR Thermal Imaging verified zero temperature anomalies across all vault seals.",
+            "deciderPersonId": "person_fdf88e90-068c-4ee3-81a9-095e41da1707",
+            "evidenceIds": [
+              "evidence_fbcbf12a-0e05-410c-a837-93962f32c092"
+            ],
+            "outcome": "VAULT_PRESSURIZATION_APPROVED",
+            "id": "decision_13e5130b-c81e-49cf-8340-f450539e4cc5",
+            "createdAt": "2026-07-24T10:25:56.991Z",
+            "updatedAt": "2026-07-24T10:25:56.991Z"
+          }
+        },
+        "timestamp": "2026-07-24T10:25:56.991Z"
+      }
+    ]
+  }
+}
